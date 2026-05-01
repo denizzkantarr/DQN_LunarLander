@@ -1,0 +1,33 @@
+{
+  "random_baseline": {
+    "mean": -181.28,
+    "std": 107.37
+  },
+  "trained_seeds": {
+    "seed_42": {
+      "final_avg": -42.39,
+      "best_avg": -40.36
+    },
+    "seed_43": {
+      "final_avg": -38.67,
+      "best_avg": -38.04
+    },
+    "seed_44": {
+      "final_avg": -27.37,
+      "best_avg": -27.37
+    }
+  },
+  "aggregate_final": {
+    "mean": -36.14333333333334,
+    "std": 6.38686847280331,
+    "min": -42.39,
+    "max": -27.37
+  },
+  "aggregate_best": {
+    "mean": -35.25666666666667,
+    "std": 5.656573363991862,
+    "min": -40.36,
+    "max": -27.37
+  },
+  "improvement": 145.13666666666666
+}

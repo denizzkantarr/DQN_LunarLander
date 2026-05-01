@@ -1,0 +1,10 @@
+venv/
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.DS_Store
+CENG685.zip
+*.mp4
+*.avi
